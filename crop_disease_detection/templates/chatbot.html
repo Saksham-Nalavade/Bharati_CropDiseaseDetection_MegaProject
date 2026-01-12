@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Chatbot Solution</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<div class="container py-5">
+    <h1 class="mb-4">Solution for: {{ disease|title }}</h1>
+    <div class="card shadow-sm p-4">
+        <p class="fs-5">{{ solution }}</p>
+    </div>
+    <a href="{% url 'predict' %}" class="btn btn-secondary mt-4">🔙 Back to Prediction</a>
+</div>
+</body>
+</html>
